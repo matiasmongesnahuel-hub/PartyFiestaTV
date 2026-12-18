@@ -1,13 +1,18 @@
-# Fiesta TV
+# Fiesta TV 🎉
 
-Juegos web multijugador para televisor y hasta cuatro celulares. El televisor crea una sala y los teléfonos se unen con un código.
+Juegos web multijugador para televisor y hasta cuatro celulares. El televisor crea una sala; los teléfonos se unen mediante QR, enlace o código.
 
-## Juegos
-- Trivia de seis preguntas.
-- Reflejos: tocar cuando aparece ¡AHORA!.
+## Funciones
+- Cuatro juegos: Trivia loca, Reflejos, Toque veloz y Memoria flash.
+- Hasta cuatro jugadores simultáneos.
+- Avatares para identificar a cada participante.
+- Clasificación y podio al terminar cada partida.
+- Efectos de sonido generados en el navegador, con botón para silenciarlos.
+- Código QR y enlace directo para entrar a una sala.
+- Interfaz responsive para televisores, móviles y computadoras.
 
 ## Publicar
-Este proyecto usa Node.js y WebSocket. Se puede desplegar como servicio web Node en Render usando el archivo `render.yaml` o configurando `npm install` y `npm start`. No sirve GitHub Pages por sí solo porque hace falta un servidor WebSocket.
+El proyecto requiere Node.js y WebSocket. Desplegar como servicio web Node en Render usando `render.yaml`, o configurar `npm install` y `npm start`. GitHub Pages no es suficiente porque hace falta un servidor WebSocket.
 
 ## Ejecutar localmente
 `npm install` y `npm start`; abrir `http://localhost:3000`.
