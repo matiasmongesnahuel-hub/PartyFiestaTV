@@ -1,0 +1,13 @@
+{
+  "name": "fiesta-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Juegos multijugador para TV y hasta cuatro celulares",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
